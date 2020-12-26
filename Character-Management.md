@@ -38,6 +38,8 @@ Lists your characters, or the characters of the mentioned user(s)
 Assuming prefix is `$`. Using `$list` would list your characters. Using `$list @User2 @OtherUser` would list the characters of users if they have any characters.
 
 ## retire
+Retires a character, requires confirmation. `$retire Character Name`. 
+**Warning** will **delete** a character whose level is less than guild's retirement level. This operation is permanent.
 
 ## switch
 Switches the currently active character.
