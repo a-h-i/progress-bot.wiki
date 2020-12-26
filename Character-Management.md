@@ -27,7 +27,7 @@ Create a character called Dale Stanley for user @SomeOne. This will create a cha
 Same but overriding starting xp value `$register @SomeOne Dale Stanley --xp 970` for both xp and gold `$register @SomeOne Dale Stanley --xp 970 --gold 1000.44`
 
 Note that character names can not start with single quotes, double quotes or angle `<` brackets.
-If you wish to start or end the character name with a single quote encase the entire name in quotes. such as `Travis Motze''
+If you wish to start or end the character name with a single quote encase the entire name in quotes. such as `'Travis Motze''`
 
 
 ## list
