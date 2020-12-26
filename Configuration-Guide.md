@@ -1,0 +1,1 @@
+Bot configuration is handled via the `config` command.
