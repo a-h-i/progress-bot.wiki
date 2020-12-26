@@ -32,6 +32,11 @@ If you wish to start or end the character name with a single quote encase the en
 
 ## list
 
+Lists your characters, or the characters of the mentioned user(s)
+
+### Examples
+Assuming prefix is `$`. Using `$list` would list your characters. Using `$list @User2 @OtherUser` would list the characters of users if they have any characters.
+
 ## retire
 
 ## switch
