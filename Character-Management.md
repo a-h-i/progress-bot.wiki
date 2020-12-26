@@ -40,3 +40,8 @@ Assuming prefix is `$`. Using `$list` would list your characters. Using `$list @
 ## retire
 
 ## switch
+Switches the currently active character.
+Please note that character names are case sensitive
+
+### Example
+Switching to a character called Bota Fetta `$switch Botta Fetta`
