@@ -29,7 +29,10 @@ A formula variable's initial value is zero.
 
 
 
-# How to set them
+# Managing Formulas
+To manage formulas we use subcommands of the config command. You must be a server admin or have one of the config roles. Refer to [this guide for info on configuration roles](Configuration-Guide)
+## Listing
+To list current formulas and the variables they set use `$config --list-reward-formulas`
 
 
 # Rewarding players
