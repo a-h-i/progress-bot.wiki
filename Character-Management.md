@@ -11,7 +11,7 @@ The bot provides several commands for managing and tracking characters.
 
 ## register
 
-Registers a new character. Only server admin or one with a character creation role can use this command.
+Registers a new character. Only server admin or one with a character creation role can use this command. [read this guide](wiki/Configuration-Guide) for info on roles.
 
 Usage `$register @Owner Character Name`. You can also override the starting xp or starting gold via `--xp <value>` and `--gold <value>` respectively. 
 
