@@ -34,6 +34,12 @@ To manage formulas we use subcommands of the config command. You must be a serve
 ## Listing
 To list current formulas and the variables they set use `$config --list-reward-formulas`
 
+## Remove
+To remove a formula that resolves to variable someVariable use `$config --reward-formulas-remove someVariable`. You can specify a list of space separated variables as well.
+
+## Define Formula
+To add a formula use the command `$config --reward-formulas-add someVariable someVariablePrevious + rewardedXp` 
+That would add a formula that uses the variable `someVariable` to accumulate rewarded xp.  
 
 # Rewarding players
 
