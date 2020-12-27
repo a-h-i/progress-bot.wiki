@@ -20,7 +20,7 @@ Well each formula is calculated with a set of variables. They are:
 |averageXp| Average of characters' xp prior to reward|
 |characterLevels| Array of characters' level prior to reward|
 |charactersXp|  Array of characters' xp prior to reward| 
-|extraValye| An extra value that can be passed to reward command, defaults to zero if not passed|
+|extraValue| An extra value that can be passed to reward command, defaults to zero if not passed|
 |numberOfCharacters| Number of characters involved|
 
 You may be asking what about `xpPrevious` ? Well in addition to the standard set of variables provided. The previous value of the calculated (Formula's) variable is provided. If we were calculating a formula for the gold variable we would have access to `goldPrevious` instead. If it were to `someOtherFormulaVariable` it would have been `someOtherFormulaVariablePrevious`
