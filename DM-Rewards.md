@@ -32,7 +32,7 @@ A formula variable's initial value is zero.
 # Managing Formulas
 To manage formulas we use sub commands of the config command. You must be a server admin or have one of the config roles. Refer to [this guide for info on configuration roles](Configuration-Guide)
 ## Listing
-To list current formulas and the variables they set use `$config --list-reward-formulas`
+To list current formulas and the variables they set use `$config --reward-formulas-list`
 
 ## Remove
 To remove a formula that resolves to variable someVariable use `$config --reward-formulas-remove someVariable`. You can specify a list of space separated variables as well.
