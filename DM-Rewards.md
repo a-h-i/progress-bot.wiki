@@ -1,3 +1,13 @@
+Page Content
+
+1. [Intro](#What-are-formulas)
+1. [Managing Formulas](#Managing-Formulas)
+   1. [Listing](#Listing)
+   1. [Removing](#Removing)
+   1. [Definition](#Define-Formula)
+1. [Rewarding Players](#Rewarding-Players)
+1. [Using DM Reward](#Using-DM-Rewards)
+
 # What are formulas
 When a player character is rewarded xp and gold their current xp and gold are added to the rewarded value to compute the new values.
 What about the DMs though? Some servers implement a system for rewarding the DMs. In order to do so using this bot you will need to set reward formulas. Before we get into how to set them, let's talk about how they work.
@@ -48,3 +58,5 @@ Usage
 $reward @Player1 Player 1 Character Name @Player2 Player 2 Character Name --xp 1200 --gold 352.12 --extra-value 2
 ```
 Rewards a list of players with 1200 xp and 352.12 gold. If the extra value is omitted it will have a value of 0 when processing the formulas. You must be a server admin or have a reward role to use this command. Refer to [this](Configuration-Guide) for help with roles.
+
+# Using DM Rewards
