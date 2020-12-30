@@ -60,3 +60,9 @@ $reward @Player1 Player 1 Character Name @Player2 Player 2 Character Name --xp 1
 Rewards a list of players with 1200 xp and 352.12 gold. If the extra value is omitted it will have a value of 0 when processing the formulas. You must be a server admin or have a reward role to use this command. Refer to [this](Configuration-Guide) for help with roles.
 
 # Using DM Rewards
+Once a dm has rewarded some players, they get their own Rewards if the guild has reward formulas.
+
+## Listing DM Rewards
+To list your own dm rewards use `$rewards` To list a another user's dm rewards just ping them i.e `$rewards @OtherUser`
+
+## Using DM Rewards
