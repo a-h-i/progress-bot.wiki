@@ -66,3 +66,4 @@ Once a dm has rewarded some players, they get their own Rewards if the guild has
 To list your own dm rewards use `$rewards` To list a another user's dm rewards just ping them i.e `$rewards @OtherUser`
 
 ## Using DM Rewards
+By using, we mean a DM with accumulated DM rewards can transfer some xp or gold to one of their characters.
