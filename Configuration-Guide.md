@@ -17,6 +17,9 @@ For an interactive mode guided config that covers the basics use the command `$c
 There are more variables that can be configured but the interactive mode covers the absolute basics required for basic functionality. 
 
 
+## Listing the current configuration
+Use `$config --list`
+
 ## Simple Variables
 
 |Name | Description|Default Value|
