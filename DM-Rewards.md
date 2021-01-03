@@ -67,3 +67,14 @@ To list your own dm rewards use `$rewards` To list a another user's dm rewards j
 
 ## Using DM Rewards
 By using, we mean a DM with accumulated DM rewards can transfer some xp or gold to one of their characters.
+
+A DM can use their rewards based on predifined **pools**.
+
+what is a pool? A pool is simply a list of variables.
+Say for example, you had two reward formulas. One is standard XP which rewards DMs say 10 percent of the rewarded xp. 
+This can be defined as `xpPrevious + 0.1 * rewardedXp` But lets say you also allow anniversary or special quests that give Bonus XP for running them. This can be defined as `bonusXpPrevious + extraValue == 2 ? 2000 : 0` Which would lead you to two variables in the DM rewards table. One corresponding to xp and another to bonusXp. Lets say we want to define a pool that uses the bonusXp first then the normal xp.
+
+We would use the command `$config --reward-pool-add xp bonusXp xp`. If we wanted to swap the order to use xp first then bonusXp it would have been `$config --reward-pool-add xp xp bonusXp`. We named the pool xp which is the first parameter. We can use any other name though.
+Refer to [this guide for info on configuration](Configuration-Guide).
+
+A dm can then transfer rewards from reward pools to *their* characters. Using the command `$dmreward xp 400xp CharacterName`. This says to use the reward pool named xp. To transfer 400xp to their character called CharacterName. The character must already exist. to transfer 400 gold instead you would swap the `400xp` to `400gold` , You might have more than one reward pool or perhaps the same pool for both xp and gold. Though no restrictions are built in.
