@@ -50,7 +50,7 @@ There are three role groups defined.
 - Reward Roles
 - Config Roles
 
-The same role may appear in more than one group
+The same role may appear in more than one group. It is also important to note that server admins and owner can run any command regardless of roles.
 
 ### Character Creation
 This role group covers the use of commands related to creating new characters. The roles that are allowed to approve new character sheets/ add new characters
