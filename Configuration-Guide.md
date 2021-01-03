@@ -26,5 +26,18 @@ There are more variables that can be configured but the interactive mode covers 
 |Starting gold| Default starting gold when using the reward command.| 0|
 |retirement level| Any character that is retired and is below this level is deleted| 20|
 
+### Prefix sub command
+Use `$config --prefix` to have the bot show the current prefix. To set the prefix to say s/ or any other string use `$config --prefix s/`
+
+### Starting Level sub command
+use `$config --starting-level` to show the current starting level. To set it use `$config --starting-level 10`
+
+### Starting gold sub command
+Use `$config --starting-gold` to show the current starting gold. To set it use `$config --starting-gold 100.5`
+
+### Retirement Level sub command
+use `$config --retirement-level` to show the current retirement level. To set it use `$config --retirement-level 15`
+
+
 
 
