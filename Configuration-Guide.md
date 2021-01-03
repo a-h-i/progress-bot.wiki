@@ -18,8 +18,9 @@ There are more variables that can be configured but the interactive mode covers 
 
 
 ## Simple Variables
+
 |Name | Description|Default Value|
-|:----:|:---------:|
+|:----:|:---------:|:-----------:|
 |Prefix|The bot's prefix. Only commands that start with this prefix will be read by the bot.| $|
 |Starting Level| A number between 1 and 20 inclusive. It is the default starting character level when using the register command| 1|
 |Starting gold| Default starting gold when using the reward command.| 0|
