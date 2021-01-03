@@ -61,6 +61,34 @@ This role group usually covers the DM roles. These roles are able to reward char
 ### Config Roles
 This can be thought of as a bot admin role. This role is allowed to set and change configuration values, including which roles are in which role group.
 
+
+### Role management sub commands
+The following sub commands are used to manage role groups
+```
+--character-creation-add-roles
+--character-creation-list-roles
+--character-creation-remove-roles
+
+--reward-add-roles
+--reward-list-roles
+--reward-remove-roles
+
+--config-add-roles
+--config-list-roles
+--config-remove-roles
+```
+
+They all function in the same way. List sub commands are used without any additional arguments. such as `$config --config-list-roles`
+
+To add one or more roles you can use `$config --reward-add-roles @Role1 @Role2`. You must actually mention the roles
+
+To remove a role use `$config --character-creation-remove-roles @Role1 @Role5` 
+
+Add and remove commands can be used with one or more roles.
+
+Mentions throughout the bot commands of roles or users must be actual mentions.
+
+
 ## Reward Formulas
 
 ## Reward Pools
