@@ -44,3 +44,23 @@ use `$config --retirement-level` to show the current retirement level. To set it
 
 
 
+## Roles
+There are three role groups defined. 
+- Character Creation
+- Reward Roles
+- Config Roles
+
+The same role may appear in more than one group
+
+### Character Creation
+This role group covers the use of commands related to creating new characters. The roles that are allowed to approve new character sheets/ add new characters
+
+### Reward Roles
+This role group usually covers the DM roles. These roles are able to reward characters with xp and gold. They also accumulate DM rewards and are able to consume their dm rewards by transferring them to their own characters.
+
+### Config Roles
+This can be thought of as a bot admin role. This role is allowed to set and change configuration values, including which roles are in which role group.
+
+## Reward Formulas
+
+## Reward Pools
