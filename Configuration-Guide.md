@@ -97,6 +97,6 @@ The following sub commands are used.
 --reward-formulas-add
 --reward-formulas-remove
 ```
-Refer to the separate guide [here](wiki/DM-Rewards) for a guide on using formulas.
+Refer to the separate guide [here](DM-Rewards) for a guide on using formulas.
 
 ## Reward Pools
