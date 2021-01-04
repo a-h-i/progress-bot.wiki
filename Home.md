@@ -2,7 +2,6 @@ progress-bot offers a character management solution for D&D westmarches hosted o
 
 The bot provides a built in help command.
 
-Check [This guide](wiki/Getting-Started) for a quick start.
 
 For configuring the bot check [read this guide](wiki/Configuration-Guide).
 
