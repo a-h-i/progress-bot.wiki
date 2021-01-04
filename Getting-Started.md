@@ -1,1 +1,0 @@
-To get started quickly with the bot
