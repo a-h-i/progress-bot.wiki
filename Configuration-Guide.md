@@ -91,4 +91,12 @@ Mentions throughout the bot commands of roles or users must be actual mentions.
 
 ## Reward Formulas
 
+The following sub commands are used.
+```
+--reward-formulas-list
+--reward-formulas-add
+--reward-formulas-remove
+```
+Refer to the separate guide [here](wiki/DM-Rewards) for a guide on using formulas.
+
 ## Reward Pools
