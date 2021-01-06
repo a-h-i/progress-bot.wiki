@@ -63,12 +63,12 @@ Rewards a list of players with 1200 xp and 352.12 gold. If the extra value is om
 Once a dm has rewarded some players, they get their own Rewards if the guild has reward formulas.
 
 ## Listing DM Rewards
-To list your own dm rewards use `$rewards` To list a another user's dm rewards just ping them i.e `$rewards @OtherUser`
+To list your own dm rewards use `$reward` To list a another user's dm rewards just ping them i.e `$reward @OtherUser`
 
 ## Using DM Rewards
 By using, we mean a DM with accumulated DM rewards can transfer some xp or gold to one of their characters.
 
-A DM can use their rewards based on predifined **pools**.
+A DM can use their rewards based on predefined **pools**.
 
 what is a pool? A pool is simply a list of variables.
 Say for example, you had two reward formulas. One is standard XP which rewards DMs say 10 percent of the rewarded xp. 
